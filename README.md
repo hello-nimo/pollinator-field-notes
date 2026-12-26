@@ -1,1 +1,1 @@
-# pollinator-field-notes
+A small, accessible, static field guide for consistent and low-disturbance pollinator observations. It offers a repeatable routine and a simple record template. All guidance is general; no observation data is collected or stored.
